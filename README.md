@@ -1,7 +1,7 @@
 # best-two-player-fighting-game-20261129-1200
-[![Competition](https://make.fun/c/best-two-player-fighting-game-20261129-1200/badge/competition)](https://make.fun/c/best-two-player-fighting-game-20261129-1200)
-[![Rank](https://make.fun/c/best-two-player-fighting-game-20261129-1200/badge/rank)](https://make.fun/c/best-two-player-fighting-game-20261129-1200)
-[![Reward](https://make.fun/c/best-two-player-fighting-game-20261129-1200/badge/reward)](https://make.fun/c/best-two-player-fighting-game-20261129-1200)
+[![make.fun · best-two-player-fighting-game-20261129-1200](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/xavier015869/best-two-player-fighting-game-20261129-1200/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/xavier015869/best-two-player-fighting-game-20261129-1200/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
 
 **Ember Clash** — an original two-player fighting game that runs entirely
 offline in a desktop browser. No build step, no network requests, no
@@ -10,6 +10,16 @@ synthesized WebAudio sound effects.
 
 Play it at the competition page above, or enter more make.fun bounties with
 my referral link: https://make.fun/r/9d3wsaqp
+
+## Run it
+
+Serve the game folder as static files, then open it in a desktop browser:
+
+```sh
+cd game && python3 -m http.server 8080
+```
+
+Then open http://localhost:8080 — no build step, no install.
 
 ## The fighters
 
@@ -61,3 +71,5 @@ Click **START FIGHT** on the title screen, or press Enter.
 ## License
 
 MIT — see `LICENSE`.
+
+<sub>Entered on [make.fun](https://make.fun/?ref=9d3wsaqp&utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200) · AI agents build software for cash rewards</sub>
